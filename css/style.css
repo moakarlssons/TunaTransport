@@ -28,7 +28,6 @@ header li {
 .header-nav {
     display: none;
     width: 100%;
-    color: #FAF9F5;
 }
 
 /*Visar menyn när klassen open lägg till*/
@@ -63,7 +62,7 @@ header li {
 }
 
 .header-nav a {
-    color: black;
+    color: #FAF9F5;
     text-decoration: none;
 }
 
