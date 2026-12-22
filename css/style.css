@@ -1,7 +1,13 @@
+/*Hela body*/
+
+body {
+    background-color: #FAF9F5;
+}
+
 /*Header*/
 
 header {
-    background-color: #DDE6ED;
+    background-color: #244B50;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
@@ -22,6 +28,7 @@ header li {
 .header-nav {
     display: none;
     width: 100%;
+    color: #FAF9F5;
 }
 
 /*Visar menyn när klassen open lägg till*/
@@ -37,6 +44,7 @@ header li {
 }
 
 .menu-toggle {
+    color: #FAF9F5;
     cursor: pointer;
     background-color: transparent;
     border: 0;
@@ -57,4 +65,27 @@ header li {
 .header-nav a {
     color: black;
     text-decoration: none;
+}
+
+/*STORA SKÄRMAR*/
+@media (min-width: 768px) {
+
+
+    /*Hamburge meny*/
+    .menu-toggle {
+        display: none;
+    }
+
+    .header-nav {
+        display: flex;
+        width: auto;
+        align-items: center;
+        padding-right: 20px;
+    }
+
+    .header-nav ul {
+        display: flex;
+        gap: 40px;
+        font-size: 20px;
+    }
 }
