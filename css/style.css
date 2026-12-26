@@ -119,7 +119,7 @@ header li {
     margin: 10px;
 }
 
-/*Puffar*/
+/*Snabbvägar*/
 
 .shortcuts {
     display: grid;
@@ -151,6 +151,8 @@ a:has(.box) {
     padding: 20px;
 }
 
+/*Reklam för app*/
+
 .mobile {
     background-color: #DCEAE5;
     display: flex;
@@ -160,6 +162,11 @@ a:has(.box) {
 
 .mobile ul {
     list-style-type: none;
+    padding-top: 10px;
+}
+
+.mobile li {
+    line-height: 2rem;
 }
 
 .mobile .images {
@@ -262,6 +269,8 @@ hr {
         font-size: 20px;
     }
 
+    /*Snabbvägar desktop*/
+
     .shortcuts {
         grid-template-columns: 1fr 1fr;
     }
@@ -270,6 +279,8 @@ hr {
     .help {
         grid-column: span 2;
     }
+
+    /*Reklam för app Desktop*/
 
     .mobile {
         display: grid;
@@ -287,6 +298,8 @@ hr {
     .mobile .images img {
         width: 30%;
     }
+
+    /*Footer*/
 
     .footerinfo {
         flex-direction: row;
