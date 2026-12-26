@@ -1,17 +1,51 @@
+/*Extern font*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --box-border-radius: 8px;
+}
+
 /*Hela body*/
 
 body {
     background-color: #FAF9F5;
+    font-family: 'Inter', sans-serif;
+}
+
+/* alla p element */
+p {
+    line-height: 1.5;
+}
+
+/*Alla bilder*/
+
+img {
+    width: 100%;
 }
 
 /*Header*/
 
 header {
     background-color: #244B50;
+    color: #FAF9F5;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     padding: 10px;
+}
+
+header input {
+    margin-inline: 40px 10px;
+    padding: 8px;
+    border-radius: 10px;
+    border: 0;
 }
 
 header li {
@@ -23,12 +57,6 @@ header li {
 }
 
 
-/*Hamburgemenyn*/
-
-.header-nav {
-    display: none;
-    width: 100%;
-}
 
 /*Visar menyn när klassen open lägg till*/
 
@@ -66,6 +94,152 @@ header li {
     text-decoration: none;
 }
 
+/*Hero*/
+
+.hero {
+    background-color: #DCEAE5;
+    color: #244B50;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.herobtn {
+    background-color: #244B50;
+    color: #FAF9F5;
+    padding: 10px 70px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/*Puffar*/
+
+.shortcuts {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+}
+
+.box {
+    background-color: #4C817C;
+    color: #FAF9F5;
+    border: none;
+    border-radius: var(--box-border-radius);
+    cursor: pointer;
+    padding: 20px;
+}
+
+.box svg {
+    margin-left: -4px;
+    margin-bottom: 5px;
+}
+
+a:has(.box) {
+    text-decoration: none;
+}
+
+.help {
+    background-color: #EFE5D6;
+    border-radius: var(--box-border-radius);
+    padding: 20px;
+}
+
+.mobile {
+    background-color: #DCEAE5;
+    display: flex;
+    flex-direction: column;
+    padding: 20px
+}
+
+.mobile ul {
+    list-style-type: none;
+}
+
+.mobile .images {
+    margin-top: 20px;
+    padding-inline: 90px;
+}
+
+.mobile img {
+    border-radius: 30px;
+}
+
+.mobilebtn {
+    background-color: #244B50;
+    color: #FAF9F5;
+    padding: 10px 70px;
+    border-radius: 10px;
+    font-size: 1rem;
+    border: none;
+    margin: 10px;
+}
+
+/*Footer*/
+
+.footer {
+    background-color: #244B50;
+    color: #FAF9F5;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.footer ul {
+    list-style-type: none;
+}
+
+.footer a {
+    color: #FAF9F5;
+}
+
+.footer li {
+    line-height: 1.5;
+}
+
+.footer h4 {
+    padding-block: 5px;
+}
+
+hr {
+    margin-block: 10px;
+}
+
+.footerinfo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+/*KONTAKT SIDA*/
+
+.contact {
+    background-color: #DCEAE5;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 20px
+}
+
+.contact h1 {
+    padding-block: 10px;
+}
+
+.contact h2 {
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+
+.contact p {
+    margin-block: 10px;
+}
+
+
+
 /*STORA SKÄRMAR*/
 @media (min-width: 768px) {
 
@@ -87,4 +261,44 @@ header li {
         gap: 40px;
         font-size: 20px;
     }
+
+    .shortcuts {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .shortcuts h2,
+    .help {
+        grid-column: span 2;
+    }
+
+    .mobile {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 20px;
+    }
+
+    .mobile .images {
+        display: flex;
+        padding: 0;
+        margin: 0;
+        justify-content: center;
+    }
+
+    .mobile .images img {
+        width: 30%;
+    }
+
+    .footerinfo {
+        flex-direction: row;
+        justify-content: space-between;
+        padding-right: 130px;
+    }
+
+    /*KONTAKT SIDA*/
+
+    .contact {
+        margin-inline: 200px;
+        padding: 30px 40px 80px 40px
+    }
+
 }
