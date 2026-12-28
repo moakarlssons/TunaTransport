@@ -38,9 +38,48 @@
             <input> <i class="fa-solid fa-magnifying-glass fa-xl"></i>
         </nav>
     </header>
-
     <main>
+        <section class="booktrip">
+            <h1>Boka en resa</h1>
+            <p>Fyll i var och när du vill resa</p>
 
+            <form>
+                <label for="fromadress">Från adress:</label>
+                <input type="text" id="fromadress" name="fromadress" placeholder="Ange upphämtningsadress">
+
+                <label for="adressto">Till adress:</label>
+                <input type="text" id="adressto" name="adressto" placeholder="Ange destination">
+
+                <label for="date">Datum:</label>
+                <input type="date" id="date" name="date">
+
+                <label for="time">Önskad tid:</label>
+                <input type="time" id="time" name="time">
+
+                <div class="return-checkbox">
+                    <input type="checkbox" id="returntrip" name="returntrip">
+
+                    <label for="returntrip">
+                        <strong>Jag vill även boka en returresa</strong>
+                        <span>Lägg till datum och tid för din hemresa</span>
+                    </label>
+
+                </div>
+
+                <div class="bookreturntrip" id="returnfields" hidden>
+                    <h2>Returresa</h2>
+                    <label for="returndate">Datum:</label>
+                    <input type="date" id="returndate" name="returndate">
+
+                    <label for="returntime">Önskad tid:</label>
+                    <input type="time" id="returntime" name="returntime">
+                </div>
+
+
+                <a href="travelneeds.html" class="primebtn">Nästa steg</a>
+            </form>
+
+        </section>
 
 
     </main>

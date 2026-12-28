@@ -30,6 +30,48 @@ img {
     width: 100%;
 }
 
+/*Knappar*/
+
+.herobtn {
+    background-color: #244B50;
+    color: #FAF9F5;
+    padding: 10px 70px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.primebtn {
+    background-color: #244B50;
+    color: #FAF9F5;
+    padding: 10px 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    align-self: flex-end;
+}
+
+.secbtn {
+
+    color: #244B50;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: 2px solid #244B50;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 10px;
+    align-self: flex-start;
+}
+
 /*Header*/
 
 header {
@@ -107,17 +149,6 @@ header li {
     margin-top: 20px;
 }
 
-.herobtn {
-    background-color: #244B50;
-    color: #FAF9F5;
-    padding: 10px 70px;
-    border-radius: 10px;
-    font-size: 1.2rem;
-    border: none;
-    cursor: pointer;
-    text-decoration: none;
-    margin: 10px;
-}
 
 /*Snabbvägar*/
 
@@ -227,7 +258,8 @@ hr {
 
 .contact,
 .accessibilityinfo,
-.info-text {
+.info-text,
+.booktrip {
     background-color: #DCEAE5;
     border-radius: 10px;
     margin: 30px;
@@ -319,7 +351,84 @@ p {
     margin-top: 20px;
 }
 
+/*Boka resa sida*/
 
+.booktrip {
+    margin-top: 30px;
+    padding-block: 25px;
+
+}
+
+.booktrip h3,
+p {
+    margin-block: 10px;
+}
+
+.booktrip form,
+.bookreturntrip {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booktrip input {
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    border: 1px solid #244B50;
+}
+
+.booktrip p {
+    margin-bottom: 30px;
+}
+
+.bookreturntrip {
+    padding: 20px;
+    background-color: #FAF9F5;
+    color: #244B50;
+    border-radius: 10px;
+}
+
+.bookreturntrip[hidden] {
+    display: none;
+}
+
+.return-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-top: 20px;
+    background-color: #FAF9F5;
+    border: 1px solid #244B50;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Checkboxen */
+.return-checkbox input {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Texten */
+.return-checkbox label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    margin: 0;
+    color: #244B50;
+    line-height: 1.5;
+}
+
+/* Underrubrik */
+.return-checkbox span {
+    font-size: 14px;
+    color: #555;
+}
 
 /*STORA SKÄRMAR*/
 @media (min-width: 768px) {
@@ -389,7 +498,8 @@ p {
 
     .contact,
     .accessibilityinfo,
-    .info-text {
+    .info-text,
+    .booktrip {
         margin-inline: 200px;
         padding: 30px 40px 80px 40px
     }
