@@ -223,14 +223,17 @@ hr {
     gap: 20px
 }
 
-/*KONTAKT SIDA*/
+/*Samlad css för alla undersidor*/
 
-.contact {
+.contact,
+.accessibilityinfo {
     background-color: #DCEAE5;
     border-radius: 10px;
     margin: 30px;
     padding: 20px
 }
+
+/*KONTAKT SIDA*/
 
 .contact h1 {
     padding-block: 10px;
@@ -245,6 +248,55 @@ hr {
     margin-block: 10px;
 }
 
+/*Tillgänglighetsredogörelse*/
+
+.accessibilityinfo h3 {
+    margin-top: 20px;
+}
+
+
+.accessibility-form {
+    margin-top: 30px;
+    padding-block: 25px;
+
+}
+
+.accessibility-form h3,
+p {
+    margin-block: 10px;
+}
+
+.accessibility-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.accessibility-form textarea {
+    resize: vertical;
+}
+
+.accessibility-form input,
+.accessibility-form textarea {
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    border: 1px solid #244B50;
+}
+
+.accessibility-form p {
+    margin-bottom: 30px;
+}
+
+.accessibility-form button {
+    background-color: #244B50;
+    color: #FAF9F5;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    align-self: flex-end;
+}
 
 
 /*STORA SKÄRMAR*/
@@ -311,9 +363,10 @@ hr {
         padding-right: 130px;
     }
 
-    /*KONTAKT SIDA*/
+    /*Samlade undersidor*/
 
-    .contact {
+    .contact,
+    .accessibilityinfo {
         margin-inline: 200px;
         padding: 30px 40px 80px 40px
     }
