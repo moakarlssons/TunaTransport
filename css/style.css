@@ -226,7 +226,8 @@ hr {
 /*Samlad css för alla undersidor*/
 
 .contact,
-.accessibilityinfo {
+.accessibilityinfo,
+.info-text {
     background-color: #DCEAE5;
     border-radius: 10px;
     margin: 30px;
@@ -248,7 +249,7 @@ hr {
     margin-block: 10px;
 }
 
-/*Tillgänglighetsredogörelse*/
+/*Tillgänglighetsredogörelse sidan*/
 
 .accessibilityinfo h3 {
     margin-top: 20px;
@@ -297,6 +298,27 @@ p {
     font-size: 1rem;
     align-self: flex-end;
 }
+
+/*Info sidan*/
+
+.info-text h2 {
+    margin-block: 20px;
+}
+
+.info-text ol>li::marker {
+    font-weight: bold;
+}
+
+.info-text li {
+    line-height: 1.8;
+}
+
+.info-text ol,
+.info-text ul {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
 
 
 /*STORA SKÄRMAR*/
@@ -366,7 +388,8 @@ p {
     /*Samlade undersidor*/
 
     .contact,
-    .accessibilityinfo {
+    .accessibilityinfo,
+    .info-text {
         margin-inline: 200px;
         padding: 30px 40px 80px 40px
     }
