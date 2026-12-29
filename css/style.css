@@ -31,6 +31,11 @@ img {
 }
 
 /*Knappar*/
+.buttons {
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+}
 
 .herobtn {
     background-color: #244B50;
@@ -48,7 +53,6 @@ img {
     background-color: #244B50;
     color: #FAF9F5;
     padding: 10px 20px;
-    margin-top: 25px;
     border-radius: 10px;
     font-size: 1.2rem;
     font-weight: bold;
@@ -59,16 +63,14 @@ img {
 }
 
 .secbtn {
-
     color: #244B50;
     padding: 10px 20px;
     border-radius: 10px;
     font-size: 1.2rem;
     font-weight: bold;
-    border: 2px solid #244B50;
+    outline: 2px solid #244B50;
     cursor: pointer;
     text-decoration: none;
-    margin: 10px;
     align-self: flex-start;
 }
 
@@ -259,7 +261,8 @@ hr {
 .contact,
 .accessibilityinfo,
 .info-text,
-.booktrip {
+.booktrip,
+.needs {
     background-color: #DCEAE5;
     border-radius: 10px;
     margin: 30px;
@@ -431,6 +434,74 @@ p {
     color: #555;
 }
 
+/*Resebehov*/
+
+fieldset {
+    border: 0;
+    /* margin: 20px; */
+}
+
+legend {
+    font-weight: bold;
+    padding-block: 10px;
+}
+
+.needs input[type="checkbox"],
+.needs input[type="radio"] {
+    display: none;
+}
+
+.alter label,
+.otherhelp label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.alter,
+.otherhelp {
+    position: relative;
+    background-color: #FAF9F5;
+    margin-block: 15px;
+    border-radius: 8px;
+}
+
+
+.alter:has(input:checked),
+.otherhelp:has(input:checked) {
+    background-color: #244B50;
+    color: #FAF9F5;
+    font-weight: bold;
+}
+
+.extra>div {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.extra input {
+    padding: 20px;
+    margin-top: 8px;
+    background-color: #FAF9F5;
+    border-radius: 8px;
+    border: none;
+}
+
+.needs textarea {
+    resize: vertical;
+}
+
+.needs textarea {
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    background-color: #FAF9F5;
+    border: none;
+}
+
 /*STORA SKÄRMAR*/
 @media (min-width: 768px) {
 
@@ -500,7 +571,8 @@ p {
     .contact,
     .accessibilityinfo,
     .info-text,
-    .booktrip {
+    .booktrip,
+    .needs {
         margin-inline: 200px;
         padding: 30px 40px 80px 40px
     }

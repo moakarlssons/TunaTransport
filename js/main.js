@@ -19,3 +19,11 @@ if (returnCheckbox && returnFields) {
         returnFields.hidden = !returnCheckbox.checked;
     });
 }
+
+// Dina resebehov
+const other = document.getElementById("other");
+const extra = document.querySelector(".extra");
+
+other.addEventListener("change", function () {
+    extra.hidden = !other.checked;
+});
