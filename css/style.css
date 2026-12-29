@@ -74,6 +74,7 @@ img {
     align-self: flex-start;
 }
 
+
 .redbtn {
     background-color: #A93300;
     color: #FAF9F5;
@@ -84,6 +85,10 @@ img {
     border: none;
     cursor: pointer;
     text-decoration: none;
+}
+
+.large {
+    padding-inline: 60px;
 }
 
 /*Header*/
@@ -280,7 +285,8 @@ hr {
 .booktrip,
 .needs,
 .review,
-.mytrips {
+.mytrips,
+.cancel {
     background-color: #DCEAE5;
     border-radius: 10px;
     margin: 30px;
@@ -587,6 +593,13 @@ legend {
     margin-top: 10px;
 }
 
+/*Säkert att du vill avboka?*/
+
+.cancel h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
 /*STORA SKÄRMAR*/
 @media (min-width: 768px) {
 
@@ -659,7 +672,8 @@ legend {
     .booktrip,
     .needs,
     .review,
-    .mytrips {
+    .mytrips,
+    .cancel {
         margin-inline: 200px;
         padding: 30px 40px 80px 40px
     }
