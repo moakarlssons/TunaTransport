@@ -74,6 +74,18 @@ img {
     align-self: flex-start;
 }
 
+.redbtn {
+    background-color: #A93300;
+    color: #FAF9F5;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
 /*Header*/
 
 header {
@@ -158,6 +170,10 @@ header li {
     display: grid;
     gap: 20px;
     padding: 20px;
+}
+
+.shortcuts h3 {
+    margin-top: 8px;
 }
 
 .box {
@@ -263,7 +279,8 @@ hr {
 .info-text,
 .booktrip,
 .needs,
-.review {
+.review,
+.mytrips {
     background-color: #DCEAE5;
     border-radius: 10px;
     margin: 30px;
@@ -509,14 +526,65 @@ legend {
 
 /*Granska din bokning*/
 
-.review h2 {}
+.review>h1,
+.review>p {
+    text-align: center;
+}
+
+.review>p {
+    margin-bottom: 30px;
+}
+
+.travelinfo h2 {
+    font-size: 1.2rem;
+}
 
 .travelinfo {
     background-color: #FAF9F5;
     padding: 15px;
     margin-top: 10px;
     border-radius: 8px;
+}
 
+/*Din resa är bokad*/
+.mypagebtn {
+    display: block;
+    width: fit-content;
+    background-color: #244B50;
+    color: #FAF9F5;
+    padding: 10px 70px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 30px auto;
+}
+
+.success-icon {
+    font-size: 4rem;
+    color: #244B50;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/*Mina resor*/
+
+.mytrips>p {
+    margin-bottom: 30px;
+}
+
+.travelsmypage a {
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.travelsmypage {
+    background-color: #FAF9F5;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    margin-top: 10px;
 }
 
 /*STORA SKÄRMAR*/
@@ -590,7 +658,8 @@ legend {
     .info-text,
     .booktrip,
     .needs,
-    .review {
+    .review,
+    .mytrips {
         margin-inline: 200px;
         padding: 30px 40px 80px 40px
     }
