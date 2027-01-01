@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Boka återkommande resa</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://kit.fontawesome.com/fbe103357e.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!--Header-->
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/TUNA.svg" alt="logotyp för Tuna trafik">
+            </a>
+        </div>
+        <button class="menu-toggle">Meny ☰</button>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="index.html">Startsida</a></li>
+
+                <li><a href="book.html">Boka resa</a></li>
+
+                <li><a href="info.html">Infomation</a></li>
+
+                <li><a href="contact.html">Kontakt</a></li>
+
+                <li><a href="mypage.html">Mina resor</a></li>
+            </ul>
+            <input> <i class="fa-solid fa-magnifying-glass fa-xl"></i>
+        </nav>
+    </header>
+    <main>
+        <section class="booktrip">
+            <h1>Boka återkommande resor</h1>
+            <p>Fyll i var och när du vill resa samt vilka veckodagar och under vilken period resorna ska gälla.</p>
+
+            <div>
+
+            </div>
+            <form>
+                <fieldset>
+                    <legend>Resan:</legend>
+                    <label for="fromadress">Från adress:</label>
+                    <input type="text" id="fromadress" name="fromadress" placeholder="Ange upphämtningsadress">
+
+                    <label for="adressto">Till adress:</label>
+                    <input type="text" id="adressto" name="adressto" placeholder="Ange destination">
+
+                    <label for="time">Önskad tid:</label>
+                    <input type="time" id="time" name="time">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Välj period:</legend>
+
+                    <label for="start">Från adress:</label>
+                    <input type="text" id="start" name="start" placeholder="1 Januari 2027">
+
+                    <label for="end">Från adress:</label>
+                    <input type="text" id="end" name="end" placeholder="1 Juni 2027">
+
+                </fieldset>
+
+                <fieldset class="days">
+                    <legend>Vilka veckodagar vill du resa:</legend>
+
+                    <div class="day">
+                        <input type="checkbox" id="mon" name="mon">
+                        <label for="mon">Mån</label>
+                    </div>
+
+                    <div class="day">
+                        <input type="checkbox" id="tue" name="tue">
+                        <label for="tue">Tis</label>
+                    </div>
+
+                    <div class="day">
+                        <input type="checkbox" id="wed" name="wed">
+                        <label for="wed">Ons</label>
+                    </div>
+
+                    <div class="day">
+                        <input type="checkbox" id="thu" name="thu">
+                        <label for="thu">Tors</label>
+                    </div>
+
+                    <div class="day">
+                        <input type="checkbox" id="fri" name="fri">
+                        <label for="fri">Fre</label>
+                    </div>
+
+                    <div class="day">
+                        <input type="checkbox" id="sat" name="sat">
+                        <label for="sat">Lör</label>
+                    </div>
+
+                    <div class="day">
+                        <input type="checkbox" id="sun" name="sun">
+                        <label for="sun">Sön</label>
+                    </div>
+
+
+
+
+                </fieldset>
+
+
+                <div class="return-checkbox">
+                    <input type="checkbox" id="returntrip" name="returntrip">
+
+                    <label for="returntrip">
+                        <strong>Jag vill även boka en återkommande returresa</strong>
+                        <span>Lägg till tid för din hemresa</span>
+                    </label>
+
+                </div>
+
+                <div class="bookreturntrip" id="returnfields" hidden>
+                    <h2>Returresa</h2>
+
+                    <label for="returntime">Önskad tid:</label>
+                    <input type="time" id="returntime" name="returntime">
+                </div>
+
+
+                <a href="travelneedsagain.html" class="primebtn">Nästa steg</a>
+            </form>
+
+        </section>
+
+
+    </main>
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

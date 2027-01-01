@@ -21,8 +21,17 @@ body {
 
 /* alla p element */
 p {
-    line-height: 1.5;
+    line-height: 1.6;
+    font-size: 1.125rem;
 }
+
+li {
+    font-size: 1.125rem;
+}
+
+/*Radlängd*/
+
+.info-text,
 
 /*Alla bilder*/
 
@@ -392,6 +401,7 @@ p {
 }
 
 .booktrip form,
+.booktrip form fieldset,
 .bookreturntrip {
     display: flex;
     flex-direction: column;
@@ -599,6 +609,38 @@ legend {
     text-align: center;
     margin-bottom: 20px;
 }
+
+/*Boka återkommande resa*/
+
+.days {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 10px !important;
+}
+
+.day input[type="checkbox"] {
+    display: none;
+}
+
+.day {
+    background-color: #FAF9F5;
+    color: #244B50;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.day form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.day:has(input:checked) {
+    background-color: #244B50;
+    color: #FAF9F5;
+    font-weight: bold;
+}
+
 
 /*STORA SKÄRMAR*/
 @media (min-width: 768px) {
