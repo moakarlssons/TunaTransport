@@ -164,6 +164,89 @@ header li {
     text-decoration: none;
 }
 
+/*Steg för steg*/
+
+.steps {
+    color: #244B50;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2rem;
+}
+
+.stepper {
+    margin-block: 2rem;
+}
+
+.stepper ol {
+    display: flex;
+    list-style: none;
+    margin-inline: 40px 30px;
+}
+
+.step {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    gap: 0.5rem;
+    color: #555;
+}
+
+.step-number {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid #777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 1.25rem;
+    left: 50%;
+    width: 100%;
+    height: 3px;
+    background-color: #999;
+}
+
+/*Aktuellt steg*/
+.step.active .step-number {
+    background-color: #244B50;
+    border-color: #244B50;
+    color: #FAF9F5;
+}
+
+/*Genomfört steg*/
+.step.completed .step-number {
+    background-color: #DCEAE5;
+    border-color: #244B50;
+    color: #244B50;
+
+}
+
+/*Kommande steg*/
+.step .step-number {
+    background-color: #FAF9F5;
+    border: 2px solid #777;
+    color: #333;
+}
+
+.step.active {
+    font-weight: bold;
+    color: #244B50;
+}
+
+.step.completed::after {
+    background-color: #244B50;
+}
+
 /*Hero*/
 
 .hero {
